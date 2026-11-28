@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T12:23:32Z",
-  "summary": "Eisenkot holds President Herzog's mandate until Dec 6 (extendable by up to 14 days) and has deals in principle with Yisrael Beiteinu and the Democrats. Kan reported late Friday that Netanyahu is weighing an offer, passed through unofficial channels, to let Eisenkot serve first in a rotation, while Eisenkot accused Likud of stalling and said his hand remains extended. UTJ's senior rabbis are expected to decide Sunday on formal talks with Eisenkot, the day Bennett's team is also due to meet Yashar!, and the bloc is reportedly aiming to sign coalition deals on Dec 2. Shas is still reported to be staying with Netanyahu.",
+  "updated": "2026-11-28T15:23:42Z",
+  "summary": "Eisenkot holds President Herzog's mandate until Dec 6 (extendable by up to 14 days) and has deals in principle with Yisrael Beiteinu and the Democrats. Kan reported late Friday that Netanyahu is weighing an offer, passed through unofficial channels, to let Eisenkot serve first in a rotation, while Eisenkot accused Likud of stalling and said his hand remains extended; Likud countered that he is playing a double game while preparing to rely on Arab parties. UTJ's senior rabbis are expected to decide Sunday on formal talks with Eisenkot, the day Bennett's team is also due to meet Yashar!, and the bloc is reportedly aiming to sign coalition deals on Dec 2. Shas is still reported to be staying with Netanyahu.",
   "phase": {
     "now": "Eisenkot has the mandate (deadline Dec 6, 2026, extendable by up to 14 days)",
     "next": "UTJ's rabbis are expected to decide Sunday on formal talks with Eisenkot, and Bennett's team is also due to meet Yashar! on Sunday; the Jerusalem Post reports the bloc is aiming to sign coalition agreements on Wednesday, Dec 2. If Eisenkot fails, Herzog can task another MK for 28 days with no extension.",
@@ -292,14 +292,14 @@
   "parties": {
     "מחל": {
       "backs": "Recommended Netanyahu",
-      "stance": "On Nov 26 Likud MK Amir Ohana said the rival bloc will form a government without Likud, the Jerusalem Post reports, citing Walla.",
+      "stance": "On Nov 27 Likud accused Eisenkot of building an alternative coalition while preparing to rely on Arab parties, which it called terror supporters, IANS reports.",
       "red_lines": [
         "No government that depends on Arab parties",
         "No rotation"
       ],
-      "date": "2026-11-26",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916196",
-      "source": "Jerusalem Post",
+      "date": "2026-11-27",
+      "url": "https://ianslive.in/israels-eisenkot-vows-to-form-new-govt-within-eight-days--20261128065237",
+      "source": "IANS",
       "lines_url": "https://www.aljazeera.com/news/2026/10/30/how-can-israel-break-its-election-deadlock",
       "lines_source": "Red lines: Al Jazeera"
     },
@@ -446,14 +446,6 @@
       "source": "Israel.com (citing Ynet)"
     },
     {
-      "at": "2026-11-27",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "Eisenkot said he aims to form a government within the eight days left on his mandate.",
-      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-he-aims-to-form-government-within-8-days-left-in-mandate/",
-      "source": "Times of Israel"
-    },
-    {
       "at": "2026-11-27T12:08:00Z",
       "who": "UTJ",
       "party": "ג",
@@ -486,6 +478,22 @@
       "source": "Jerusalem Post"
     },
     {
+      "at": "2026-11-27",
+      "who": "Likud",
+      "party": "מחל",
+      "text": "Likud responded that Eisenkot is playing a \"political double game\" by assembling an alternative coalition while preparing to rely on Arab parties, IANS reports.",
+      "url": "https://ianslive.in/israels-eisenkot-vows-to-form-new-govt-within-eight-days--20261128065237",
+      "source": "IANS"
+    },
+    {
+      "at": "2026-11-27",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Eisenkot said he aims to form a government within the eight days left on his mandate.",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-he-aims-to-form-government-within-8-days-left-in-mandate/",
+      "source": "Times of Israel"
+    },
+    {
       "at": "2026-11-26T22:54:00Z",
       "who": "Gadi Eisenkot",
       "party": "דרך",
@@ -500,6 +508,22 @@
       "text": "Amit Segal and News.co.il report UTJ's rabbis have not yet formally approved talks with Eisenkot, contradicting earlier Kan and Ynet reports.",
       "url": "https://www.israel.com/news/degel-hatorah-rabbis-back-formal-coalition-talks-with-gadi-eisenkot",
       "source": "Israel.com (citing Amit Segal, News.co.il)"
+    },
+    {
+      "at": "2026-11-26T11:47:00Z",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Channel 12 reports Eisenkot aims to sign deals with Bennett and Golan before Shabbat, and Channel 13 says the Democrats won't get any of the four senior ministries, Israel National News reports.",
+      "url": "https://www.israelnationalnews.com/news/437194",
+      "source": "Israel National News"
+    },
+    {
+      "at": "2026-11-26T10:51:00Z",
+      "who": "Naftali Bennett",
+      "party": "רק",
+      "text": "Ynet reports Bennett has stayed publicly silent and is waiting to see the Haredi concessions and Eisenkot's plans for Ra'am before declaring his position.",
+      "url": "https://www.ynetnews.com/article/s1pttyhj7e",
+      "source": "Ynet News"
     },
     {
       "at": "2026-11-26",
@@ -574,14 +598,6 @@
       "source": "Reuters (via Al-Monitor)"
     },
     {
-      "at": "2026-11-26T10:51:00Z",
-      "who": "Naftali Bennett",
-      "party": "רק",
-      "text": "Ynet reports Bennett has stayed publicly silent and is waiting to see the Haredi concessions and Eisenkot's plans for Ra'am before declaring his position.",
-      "url": "https://www.ynetnews.com/article/s1pttyhj7e",
-      "source": "Ynet News"
-    },
-    {
       "at": "2026-11-26",
       "who": "Change bloc",
       "party": "דרך",
@@ -614,14 +630,6 @@
       "source": "Jerusalem Post"
     },
     {
-      "at": "2026-11-26T11:47:00Z",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "Channel 12 reports Eisenkot aims to sign deals with Bennett and Golan before Shabbat, and Channel 13 says the Democrats won't get any of the four senior ministries, Israel National News reports.",
-      "url": "https://www.israelnationalnews.com/news/437194",
-      "source": "Israel National News"
-    },
-    {
       "at": "2026-11-26",
       "who": "Naftali Bennett",
       "party": "רק",
@@ -650,14 +658,6 @@
       "who": "Benjamin Netanyahu",
       "party": "מחל",
       "text": "Kan reports Netanyahu told aides he is not optimistic Eisenkot will fail, while Likud called the report fake news, the Times of Israel reports.",
-      "url": "https://www.timesofisrael.com/eisenkot-bloc-said-to-fight-over-ministries-as-pm-frets-only-a-miracle-will-save-him/",
-      "source": "Times of Israel"
-    },
-    {
-      "at": "2026-11-25",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "Eisenkot met President Herzog on Wednesday to update him on the talks but did not tell him he had assembled a government, the Times of Israel reports.",
       "url": "https://www.timesofisrael.com/eisenkot-bloc-said-to-fight-over-ministries-as-pm-frets-only-a-miracle-will-save-him/",
       "source": "Times of Israel"
     }
