@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:23:37Z",
+  "updated": "2026-11-29T21:24:51Z",
   "summary": "Eisenkot holds President Herzog's mandate until Dec 6, and Hebrew media cited by the Times of Israel report that Yashar! has signed a coalition agreement with Yisrael Beiteinu, with the Democrats also agreed. His Sunday meeting with Netanyahu ended without agreement, and Ynet reports no further unity meetings are planned; sources close to Eisenkot told the Jerusalem Post Likud could join only after his bloc forms a government. Eisenkot then met Bennett in Herzliya, and Bennett's camp reported significant progress but no signed deal, with Bennett wanting a Haredi conscription framework first. UTJ held its first formal talks with Yashar! on Sunday, where Ynet reports it sought draft exemptions without sanctions and Haredi education autonomy, while Netanyahu-aligned UTJ MK Porush criticized the process.",
   "phase": {
     "now": "Eisenkot has the mandate (deadline Dec 6, 2026, extendable by up to 14 days)",
@@ -358,13 +358,13 @@
     },
     "אמת": {
       "backs": "Recommended Eisenkot",
-      "stance": "On Nov 28 Golan rejected Netanyahu's rotation offer as tricks and deceit, saying Netanyahu has lost.",
+      "stance": "On Nov 29, after the unity talks broke off, Golan told Eisenkot the public is behind him and urged a genuine change government, Ynet reports.",
       "red_lines": [
         "No Netanyahu government"
       ],
-      "date": "2026-11-28",
-      "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
-      "source": "Al Jazeera"
+      "date": "2026-11-29",
+      "url": "https://www.ynetnews.com/article/s12rdqf1ql",
+      "source": "Ynet News"
     },
     "ל": {
       "backs": "Recommended Eisenkot",
@@ -450,6 +450,22 @@
     }
   },
   "timeline": [
+    {
+      "at": "2026-11-29",
+      "who": "Moshe Feiglin",
+      "party": "ט",
+      "text": "Zehut's Feiglin said in a video he would serve in a government only with a senior security post, otherwise backing it from outside, the Times of Israel reports.",
+      "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/",
+      "source": "Times of Israel"
+    },
+    {
+      "at": "2026-11-29",
+      "who": "Yair Golan",
+      "party": "אמת",
+      "text": "After the unity talks broke off, Golan told Eisenkot \"the Israeli public is behind you\" and called for a real change government.",
+      "url": "https://www.ynetnews.com/article/s12rdqf1ql",
+      "source": "Ynet News"
+    },
     {
       "at": "2026-11-29T15:40:00Z",
       "who": "Naftali Bennett",
@@ -673,22 +689,6 @@
       "text": "The Jerusalem Post reports assessments that UTJ will move Sunday toward a deal with the change bloc unless Netanyahu agrees by Saturday night to serve second in a rotation.",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916369",
       "source": "Jerusalem Post"
-    },
-    {
-      "at": "2026-11-27T18:40:00Z",
-      "who": "Benjamin Netanyahu",
-      "party": "מחל",
-      "text": "Kan reports Netanyahu is weighing, via unofficial channels, letting Eisenkot serve first in a rotation, with no Likud comment reported.",
-      "url": "https://www.israel.com/news/netanyahu-weighs-letting-eisenkot-serve-first-in-a-rotation-government",
-      "source": "Israel.com (citing Kan)"
-    },
-    {
-      "at": "2026-11-27T18:40:00Z",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "Eisenkot accused Likud of stalling, called the rotation question only part of the dispute, and said his hand remains extended.",
-      "url": "https://www.israel.com/news/netanyahu-weighs-letting-eisenkot-serve-first-in-a-rotation-government",
-      "source": "Israel.com (citing Ynet)"
     }
   ]
 }
