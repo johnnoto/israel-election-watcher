@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T12:25:56Z",
+  "updated": "2026-11-30T15:24:10Z",
   "summary": "Eisenkot holds President Herzog's mandate until Dec 6 and has signed coalition deals with Yisrael Beiteinu and the Democrats, after his unity talks with Netanyahu ended without agreement. Bennett's Together has not signed; he reportedly wants to review the Yashar!–UTJ draft-law deal first, and Kan reports he is still talking with Netanyahu's camp through Ron Dermer. UTJ's rabbis reportedly want to see a written draft law before approving any deal. Officials quoted by Ynet say Eisenkot's allies aim to swear in a government on Monday, Dec 7.",
   "phase": {
     "now": "Eisenkot has the mandate (deadline Dec 6, 2026, extendable by up to 14 days)",
@@ -467,6 +467,14 @@
       "source": "Ynet News"
     },
     {
+      "at": "2026-11-29",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Israel Hayom sources expect Eisenkot to announce deals with UTJ and Ra'am within 48 hours, with a swearing-in possible late this week or next Sunday.",
+      "url": "https://worldisraelnews.com/bennett-continues-talks-with-netanyahu-as-eisenkot-nears-coalition-deal-with-arab-parties/",
+      "source": "World Israel News (citing Israel Hayom)"
+    },
+    {
       "at": "2026-11-30",
       "who": "Gadi Eisenkot",
       "party": "דרך",
@@ -681,14 +689,6 @@
       "text": "Abbas told Channel 12 that Ra'am considers Hamas a terror organization, citing an Oct 7 inquiry bill his party backed.",
       "url": "https://www.i24news.tv/en/news/israel/politics/artc-mansour-abbas-calls-hamas-a-terrorist-group-says-matter-is-settled",
       "source": "i24NEWS"
-    },
-    {
-      "at": "2026-11-28T18:48:00Z",
-      "who": "Yousef Jabareen",
-      "party": "ודם",
-      "text": "Joint List leader Jabareen called for Netanyahu's government to be removed this coming week.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
-      "source": "Al Jazeera"
     }
   ]
 }
