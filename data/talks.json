@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T06:26:24Z",
-  "summary": "Eisenkot holds President Herzog's mandate until Dec 6 and has signed coalition deals with Yisrael Beiteinu and the Democrats, but Bennett's Together has not signed and wants to see the Yashar!–UTJ draft deal first. Talks with UTJ are reportedly snagged on its rabbis' demand to retroactively clear about 100,000 draft evaders, with the final call resting with Rabbis Lando and Hirsch. After unity talks with Likud stalled, Netanyahu called a mass rally outside the Knesset on the evening of Dec 1 against a government backed by Arab parties, with Smotrich and Ben-Gvir set to attend. Eisenkot's camp still aims to tell Herzog this week that it has a government.",
+  "updated": "2026-12-01T09:19:28Z",
+  "summary": "Eisenkot holds President Herzog's mandate until Dec 6 and has signed coalition deals with Yisrael Beiteinu and the Democrats, while Bennett says Together agrees with Yashar! on most issues but will not sign before an agreed conscription plan. UTJ is waiting for Yashar!'s draft proposal, with its rabbis reportedly demanding retroactive relief for about 100,000 draft evaders and Rabbis Lando and Hirsch holding the final say. After unity talks with Likud collapsed, Netanyahu called a rally outside the Knesset on the evening of Dec 1 against a government backed by Arab parties. Eisenkot spoke with Trump on Dec 1 and his camp still aims to tell Herzog this week that it has a government.",
   "phase": {
     "now": "Eisenkot has the mandate (deadline Dec 6, 2026, extendable by up to 14 days)",
     "next": "Eisenkot reportedly aims to notify Herzog by Wednesday, Dec 2, or by the end of the week that he has a coalition, with allies eyeing a swearing-in around Monday, Dec 7. That first requires signed deals with Bennett's Together and any other partners. If Eisenkot fails, Herzog can task another MK for 28 days with no extension.",
@@ -340,26 +340,26 @@
     },
     "דרך": {
       "backs": "Recommended Eisenkot; holds the mandate",
-      "stance": "On Nov 30 Eisenkot said unity talks with Likud had reached an impasse and urged the parties of change to rise to the occasion, the Times of Israel reports.",
+      "stance": "On Dec 1 Eisenkot said the next government would honour Netanyahu's diplomatic agreements and pursue the war aims in Gaza, AFP reports.",
       "red_lines": [
         "National service for all",
         "Netanyahu out",
         "No rotation with Netanyahu",
         "Partners must accept his four principles"
       ],
-      "date": "2026-11-30",
-      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-talks-with-likud-at-an-impasse-calls-on-bennett-to-rise-to-the-occasion/",
-      "source": "Times of Israel"
+      "date": "2026-12-01",
+      "url": "https://www.al-monitor.com/originals/2026/12/israels-netanyahu-calls-rally-unity-talks-break-down",
+      "source": "AFP (via Al-Monitor)"
     },
     "רק": {
       "backs": "Recommended Eisenkot",
-      "stance": "Bennett reportedly told Eisenkot he won't sign before reviewing the Yashar!–UTJ draft-law deal, and Kan reports he wants the unity route tried first.",
+      "stance": "On Nov 30 Bennett said Together agrees with Yashar! on 90% of issues but awaits an agreed conscription plan before signing, the Times of Israel reports.",
       "red_lines": [
         "No Netanyahu government",
         "No government reliant on Arab parties (per Ynet)"
       ],
       "date": "2026-11-30",
-      "url": "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
+      "url": "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
       "source": "Times of Israel"
     },
     "אמת": {
@@ -457,12 +457,60 @@
   },
   "timeline": [
     {
+      "at": "2026-12-01",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Eisenkot's office said he spoke by phone with Trump about Iran, disarming Hamas and expanding the Abraham Accords, Reuters reports via Al-Monitor.",
+      "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-speaks-trump-coalition-talks-gain-steam",
+      "source": "Reuters (via Al-Monitor)"
+    },
+    {
+      "at": "2026-12-01",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Eisenkot said the next government would honour Netanyahu's diplomatic agreements and pursue the war aims in Gaza, AFP reports.",
+      "url": "https://www.al-monitor.com/originals/2026/12/israels-netanyahu-calls-rally-unity-talks-break-down",
+      "source": "AFP (via Al-Monitor)"
+    },
+    {
       "at": "2026-12-01T04:04:00Z",
       "who": "UTJ",
       "party": "ג",
       "text": "Kan reports UTJ's rabbis demand retroactively cancelling about 100,000 Haredi draft evaders' criminal status, a major sticking point in talks with Yashar!.",
       "url": "https://www.timesofisrael.com/utj-said-to-seek-nixing-of-100000-haredi-draft-dodgers-criminal-status-in-coalition-talks/",
       "source": "Times of Israel (citing Kan)"
+    },
+    {
+      "at": "2026-11-30",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Eisenkot said any draft law will require compromises from all sides as he seeks a realistic, comprehensive conscription outline.",
+      "url": "https://www.timesofisrael.com/utj-said-to-seek-nixing-of-100000-haredi-draft-dodgers-criminal-status-in-coalition-talks/",
+      "source": "Times of Israel"
+    },
+    {
+      "at": "2026-11-30",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Eisenkot reportedly aims to inform Herzog by Wednesday that he has formed a coalition.",
+      "url": "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
+      "source": "Times of Israel"
+    },
+    {
+      "at": "2026-11-30",
+      "who": "Benjamin Netanyahu",
+      "party": "מחל",
+      "text": "Channel 13 reports a Netanyahu delegation including lawyer Zion Amir told UTJ's Rabbi Hirsch that Eisenkot's draft compromises would not hold up in court.",
+      "url": "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
+      "source": "Times of Israel (citing Channel 13)"
+    },
+    {
+      "at": "2026-11-30",
+      "who": "Naftali Bennett",
+      "party": "רק",
+      "text": "Bennett reportedly told Eisenkot he won't sign a coalition deal before reviewing the Yashar!–UTJ draft-law agreement, and Kan says he wants the unity route tried first.",
+      "url": "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
+      "source": "Times of Israel"
     },
     {
       "at": "2026-11-30T20:37:00Z",
@@ -481,20 +529,20 @@
       "source": "Jerusalem Post"
     },
     {
-      "at": "2026-11-30",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "Eisenkot said any draft law will require compromises from all sides as he seeks a realistic, comprehensive conscription outline.",
-      "url": "https://www.timesofisrael.com/utj-said-to-seek-nixing-of-100000-haredi-draft-dodgers-criminal-status-in-coalition-talks/",
+      "at": "2026-11-30T18:48:00Z",
+      "who": "Naftali Bennett",
+      "party": "רק",
+      "text": "Bennett said Together agrees with Yashar! on 90% of issues but is waiting for an agreed conscription plan before signing.",
+      "url": "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
       "source": "Times of Israel"
     },
     {
-      "at": "2026-11-30T13:03:00Z",
-      "who": "Naftali Bennett",
-      "party": "רק",
-      "text": "Bennett is reportedly unhappy with the emerging split of ministries, having sought Defense, while Liberman's deal is said to be headed by the Defense Ministry.",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916604",
-      "source": "Jerusalem Post"
+      "at": "2026-11-30T18:48:00Z",
+      "who": "Yaakov Asher",
+      "party": "ג",
+      "text": "UTJ chair Asher said the party is waiting for Yashar!'s draft law or principles document.",
+      "url": "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
+      "source": "Times of Israel"
     },
     {
       "at": "2026-11-30T14:23:00Z",
@@ -511,6 +559,14 @@
       "text": "Smotrich urged named Eisenkot-bloc MKs to vote against a minority government and attacked Eisenkot, Bennett and Liberman for silence on the AG's E1 intervention.",
       "url": "https://www.timesofisrael.com/liveblog_entry/smotrich-blasts-ag-over-e1-intervention-urges-eisenkot-bloc-mks-to-block-minority-government/",
       "source": "Times of Israel"
+    },
+    {
+      "at": "2026-11-30T13:03:00Z",
+      "who": "Naftali Bennett",
+      "party": "רק",
+      "text": "Bennett is reportedly unhappy with the emerging split of ministries, having sought Defense, while Liberman's deal is said to be headed by the Defense Ministry.",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916604",
+      "source": "Jerusalem Post"
     },
     {
       "at": "2026-11-30T11:43:00Z",
@@ -537,44 +593,12 @@
       "source": "JFeed (citing Channel 14)"
     },
     {
-      "at": "2026-11-29T21:34:00Z",
-      "who": "Naftali Bennett",
-      "party": "רק",
-      "text": "Sources told the Times of Israel Bennett flew to the UAE last week to sound out Emirati leaders on a unity government; his office says he doesn't discuss internal politics with foreign leaders.",
-      "url": "https://www.timesofisrael.com/bennett-flew-to-uae-to-consult-with-emirati-leadership-on-potential-unity-government-sources/",
-      "source": "Times of Israel"
-    },
-    {
-      "at": "2026-11-29T20:52:00Z",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "Senior political officials told Ynet that Eisenkot's allies aim to swear in a government on Monday, Dec 7, once all coalition deals are signed.",
-      "url": "https://www.ynetnews.com/article/bjoha11qjme",
-      "source": "Ynet News"
-    },
-    {
       "at": "2026-11-29",
       "who": "Gadi Eisenkot",
       "party": "דרך",
       "text": "Israel Hayom sources expect Eisenkot to announce deals with UTJ and Ra'am within 48 hours, with a swearing-in possible late this week or next Sunday.",
       "url": "https://worldisraelnews.com/bennett-continues-talks-with-netanyahu-as-eisenkot-nears-coalition-deal-with-arab-parties/",
       "source": "World Israel News (citing Israel Hayom)"
-    },
-    {
-      "at": "2026-11-30",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "Eisenkot reportedly aims to inform Herzog by Wednesday that he has formed a coalition.",
-      "url": "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
-      "source": "Times of Israel"
-    },
-    {
-      "at": "2026-11-30",
-      "who": "Benjamin Netanyahu",
-      "party": "מחל",
-      "text": "Channel 13 reports a Netanyahu delegation including lawyer Zion Amir told UTJ's Rabbi Hirsch that Eisenkot's draft compromises would not hold up in court.",
-      "url": "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
-      "source": "Times of Israel (citing Channel 13)"
     },
     {
       "at": "2026-11-29",
@@ -585,36 +609,12 @@
       "source": "Times of Israel (citing Ynet)"
     },
     {
-      "at": "2026-11-30",
-      "who": "Naftali Bennett",
-      "party": "רק",
-      "text": "Bennett reportedly told Eisenkot he won't sign a coalition deal before reviewing the Yashar!–UTJ draft-law agreement, and Kan says he wants the unity route tried first.",
-      "url": "https://www.timesofisrael.com/bennett-said-to-tell-eisenkot-he-wont-agree-to-coalition-before-reviewing-yashar-utj-deal/",
-      "source": "Times of Israel"
-    },
-    {
       "at": "2026-11-29",
       "who": "Yousef Jabareen",
       "party": "ודם",
       "text": "Joint List chair Jabareen said he is ready to join an Eisenkot-led coalition and opposed unity talks with Netanyahu.",
       "url": "https://www.dailymaverick.co.za/article/2026-11-30-israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu/",
       "source": "Reuters (via Daily Maverick)"
-    },
-    {
-      "at": "2026-11-29T17:30:00Z",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "JFeed, citing unnamed sources, reports Eisenkot's camp is preparing a confidence vote as early as Wednesday or Thursday, Dec 3.",
-      "url": "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday",
-      "source": "JFeed"
-    },
-    {
-      "at": "2026-11-29T15:16:00Z",
-      "who": "Yashar!",
-      "party": "דרך",
-      "text": "After the Eisenkot–Bennett meeting, Yashar! said team talks continue with no breakthrough; Hebrew media say Eisenkot hopes to sign with Bennett on Monday.",
-      "url": "https://timesofisrael.com/liveblog_entry/after-bennett-meeting-ends-eisenkots-party-says-talks-ongoing-no-breakthrough-seen",
-      "source": "Times of Israel"
     },
     {
       "at": "2026-11-29",
@@ -633,14 +633,6 @@
       "source": "Ynet News"
     },
     {
-      "at": "2026-11-29T15:40:00Z",
-      "who": "Naftali Bennett",
-      "party": "רק",
-      "text": "Sources close to Bennett reported significant progress with Yashar!, though no coalition deal was signed.",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916496",
-      "source": "Jerusalem Post"
-    },
-    {
       "at": "2026-11-29",
       "who": "Avigdor Liberman",
       "party": "ל",
@@ -657,30 +649,6 @@
       "source": "Israel.com (citing Ynet)"
     },
     {
-      "at": "2026-11-29T14:55:00Z",
-      "who": "UTJ",
-      "party": "ג",
-      "text": "UTJ envoy Ben Tzur held the party's first formal coalition talks with Yashar!'s team in Herzliya, per Ynet.",
-      "url": "https://www.israel.com/news/utj-sets-out-draft-and-education-demands-in-first-talks-with-eisenkots-party",
-      "source": "Israel.com (citing Ynet)"
-    },
-    {
-      "at": "2026-11-29T15:16:00Z",
-      "who": "Miki Zohar",
-      "party": "מחל",
-      "text": "Likud's Zohar warned UTJ that joining an Eisenkot government would be a break with the right.",
-      "url": "https://www.jfeed.com/news-israel/zohar-warns-utj-against-joining-eisenkot",
-      "source": "JFeed"
-    },
-    {
-      "at": "2026-11-29T14:07:00Z",
-      "who": "Naftali Bennett",
-      "party": "רק",
-      "text": "Bennett and Eisenkot met face to face in Herzliya for under an hour after hours of team talks.",
-      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-bennett-meet-directly-for-coalition-talks-as-prospects-for-unity-government-fade/",
-      "source": "Times of Israel"
-    },
-    {
       "at": "2026-11-29",
       "who": "Ynet",
       "party": "דרך",
@@ -689,12 +657,44 @@
       "source": "JBizNews (citing Ynet)"
     },
     {
-      "at": "2026-11-29T12:10:00Z",
-      "who": "Likud and Yashar!",
-      "party": "מחל",
-      "text": "A joint Likud–Yashar! statement called the talks businesslike but said large gaps remain.",
-      "url": "https://www.jfeed.com/news-israel/netanyahu-eisenkot-unity-meeting-large-gaps",
+      "at": "2026-11-29T21:34:00Z",
+      "who": "Naftali Bennett",
+      "party": "רק",
+      "text": "Sources told the Times of Israel Bennett flew to the UAE last week to sound out Emirati leaders on a unity government; his office says he doesn't discuss internal politics with foreign leaders.",
+      "url": "https://www.timesofisrael.com/bennett-flew-to-uae-to-consult-with-emirati-leadership-on-potential-unity-government-sources/",
+      "source": "Times of Israel"
+    },
+    {
+      "at": "2026-11-29T20:52:00Z",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Senior political officials told Ynet that Eisenkot's allies aim to swear in a government on Monday, Dec 7, once all coalition deals are signed.",
+      "url": "https://www.ynetnews.com/article/bjoha11qjme",
+      "source": "Ynet News"
+    },
+    {
+      "at": "2026-11-29T17:30:00Z",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "JFeed, citing unnamed sources, reports Eisenkot's camp is preparing a confidence vote as early as Wednesday or Thursday, Dec 3.",
+      "url": "https://www.jfeed.com/news-israel/eisenkot-government-swearing-in-thursday",
       "source": "JFeed"
+    },
+    {
+      "at": "2026-11-29T15:40:00Z",
+      "who": "Naftali Bennett",
+      "party": "רק",
+      "text": "Sources close to Bennett reported significant progress with Yashar!, though no coalition deal was signed.",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916496",
+      "source": "Jerusalem Post"
+    },
+    {
+      "at": "2026-11-29T15:16:00Z",
+      "who": "Yashar!",
+      "party": "דרך",
+      "text": "After the Eisenkot–Bennett meeting, Yashar! said team talks continue with no breakthrough; Hebrew media say Eisenkot hopes to sign with Bennett on Monday.",
+      "url": "https://timesofisrael.com/liveblog_entry/after-bennett-meeting-ends-eisenkots-party-says-talks-ongoing-no-breakthrough-seen",
+      "source": "Times of Israel"
     }
   ]
 }
