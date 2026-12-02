@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02T12:18:38Z",
-  "summary": "Eisenkot, who holds President Herzog's mandate until Dec 6, has signed coalition terms with every party in his bloc, and Channel 12 now expects him to announce on Dec 2 or Dec 3 that he has formed a government, AFP reports. He is making a last-minute push to bring UTJ in, with military service for yeshiva students still the sticking point, and no ruling from UTJ's rabbis had been reported by midday Dec 2. Ra'am has said it will back the government without a formal deal, and AFP says Eisenkot appears ready to present even a minority government and broaden it later. Netanyahu again urged a unity government and warned against relying on Arab parties, while Eisenkot's Yashar condemned the Dec 1 right-wing rally near the Knesset.",
+  "updated": "2026-12-02T15:24:29Z",
+  "summary": "Eisenkot, who holds President Herzog's mandate until Sunday, Dec 6, has signed coalition terms with every party in his bloc and is expected to tell Herzog he has formed a government. Channel 12 reports, via the Times of Israel, that he aims to swear it in before the deadline even without UTJ, whose talks are stuck on yeshiva students' military service; UTJ officials want him to seek a 14-day extension, which he is reportedly reluctant to do. Without UTJ he would lead a minority government relying on Ra'am and possibly the Joint List, and Ra'am has said it will back the government without a formal deal. Netanyahu continues to urge a unity government and warn against relying on Arab parties.",
   "phase": {
     "now": "Eisenkot has the mandate (deadline Dec 6, 2026, extendable by up to 14 days)",
-    "next": "Channel 12 expects Eisenkot to tell Herzog on Dec 2 or Dec 3 that he has formed the 38th government, AFP reports; a Knesset confidence vote must then follow within seven days. If he fails, Herzog can task another MK for 28 days with no extension.",
-    "url": "https://www.thestandard.com.hk/world/article/350256/Israels-Eisenkot-courts-ultra-Orthodox-parties-before-new-government-announcement",
-    "source": "The Standard (AFP)"
+    "next": "Eisenkot is expected to tell Herzog he has formed the 38th government and aims to hold the Knesset confidence vote before his mandate expires on Dec 6, even without UTJ, Channel 12 reports. If he fails, Herzog can task another MK for 28 days with no extension.",
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/",
+    "source": "Times of Israel (citing Channel 12)"
   },
   "scenarios": [
     {
@@ -91,7 +91,7 @@
         "עם"
       ],
       "status": "short",
-      "note": "The 2021 Bennett–Lapid model. Ynet reports, citing unnamed sources, that Eisenkot authorized examining a minority government with Ra'am inside and UTJ abstaining, possibly as leverage in unity talks; Yashar says such reports are not issued on its behalf. It falls short of 61 and Liberman rejects any government dependent on Arab or Haredi parties. Unnamed sources tell Ynet that Liberman berated Eisenkot at a Saturday meeting, saying the minority-government push hurt the bloc. On Nov 8 ANI, citing Haaretz and an unnamed senior Ra'am member, reported that Ra'am will support an Eisenkot government. A senior bloc figure told Ynet on Nov 8 that Liberman has no intention of backing a narrower emergency government without a majority. Eisenkot formally received the mandate on Nov 8 with 28 days to form a government, the Jerusalem Post reports. On Nov 8 Liberman posted that he would not help establish a government dependent on Arab parties, Ynet reports. A Ynet analysis on Nov 8, citing people close to Eisenkot, says he sees unity with Netanyahu as a last resort and may bring a minority government to a confidence vote without full coalition agreement. On Nov 8 Golan said that if Liberman wants a government that won't draft the Haredim he can form one with Netanyahu, while Liberman called Golan's criticism stupid and malicious, Ynet reports. Ynet reports that at their Nov 9 meeting Liberman asked Eisenkot to drop the idea of a minority government backed by Arab parties. On Nov 10 Ynet reported, citing unnamed sources, that Abbas has agreed in principle to Eisenkot's condition of recognizing Hamas as a terrorist organization, and Golan confirmed talks with Ra'am are underway. On Nov 17 Ra'am's Abbas warned that a minority government without the Haredi parties would be very dangerous and could not survive, the Times of Israel reports. On Nov 19 the Times of Israel, citing Hebrew media and Haaretz, reported Eisenkot plans a Knesset vote on a minority government with Ra'am voting in favor without a deal and the Joint List abstaining; no statement from Eisenkot accompanied the reports. Later on Nov 19 Channel 13 reported that Bennett told Eisenkot he would not back such a government at this stage, and the Times of Israel says Liberman would vote against it. On Nov 20 Yashar officials told the Jerusalem Post the party will put a minority government to a vote before Dec 6 if talks fail, with Ra'am and the Joint List offering outside support but no ministers. Later on Nov 20 Eisenkot himself said he would form an emergency government if a broad coalition can't be built, the Times of Israel reports. Netanyahu warned on Nov 20 that such a government relying on Arab-party votes could form as early as next week and called it inconceivable, Israel National News reports. Shas's newspaper Haderech called Eisenkot's minority-government plan dangerous on its Nov 21 front page, Ynet reports. On Nov 23 Kan reported, per the Times of Israel as relayed by ANI, that Eisenkot is weighing a surprise coalition announcement and a Knesset vote within a day or two to curb defections. On Nov 24 Ynet reported that Bennett wants more time and is expected to vote against a rushed minority government, deciding only near the end of the mandate. On Nov 25 Liberman told Kan he would allow a government backed by UTJ and possibly Ra'am, Ynet reports. On Nov 26 Walla reported, per the Jerusalem Post, that Eisenkot has resolved to swear in a government even if talks with Likud and the Haredi parties fail. On Nov 26 Abbas predicted a government of the change bloc, Ra'am and UTJ with Joint List outside support, the Times of Israel reports, and Walla reports Eisenkot wants such a government with outside Ra'am support as early as next Wednesday. On Nov 27 Channel 12 reported that Ra'am pledged to back an Eisenkot government's votes for its full term, including security decisions, and seeks cabinet posts for Abbas and Yoav Segalovitz, the Times of Israel reports. On Nov 28 Abbas told Channel 12 that he and Ra'am consider Hamas a terror organization and that the matter is settled, i24NEWS reports, though AFP describes him as stopping short of explicit recognition. On Nov 29 JFeed, citing unnamed sources, reported that if talks with Bennett or UTJ fail in time, Eisenkot would form a government relying on Ra'am and the Joint List plus whichever of the two has agreed. On Nov 29 senior political officials told Ynet that Eisenkot's allies aim to swear in a government on Monday, Dec 7. On Nov 30 Netanyahu called supporters to a Dec 1 rally outside the Knesset against an Eisenkot government backed by Arab parties, the Times of Israel reports; the Jerusalem Post lists Smotrich and Ben-Gvir among confirmed attendees. On Dec 1 Ynet reported Yashar! and Together had agreed the main outstanding issues overnight, with Bennett still awaiting the conscription framework before signing. On Dec 1 Eisenkot said all bloc parties had agreed coalition terms and that he would widen the government before or after its swearing-in, Reuters reports. On Dec 1 Kan reported, per ANI, that Abbas told the bloc Ra'am would back the government without a formal coalition agreement, and Channel 12 reported Eisenkot plans to tell Herzog on Dec 2 that he has formed a government.",
+      "note": "Channel 12 reports, via the Times of Israel on Dec 2, that if UTJ does not sign Eisenkot could govern as a minority relying on Ra'am and the Joint List while talks with UTJ continue. The 2021 Bennett–Lapid model. Ynet reports, citing unnamed sources, that Eisenkot authorized examining a minority government with Ra'am inside and UTJ abstaining, possibly as leverage in unity talks; Yashar says such reports are not issued on its behalf. It falls short of 61 and Liberman rejects any government dependent on Arab or Haredi parties. Unnamed sources tell Ynet that Liberman berated Eisenkot at a Saturday meeting, saying the minority-government push hurt the bloc. On Nov 8 ANI, citing Haaretz and an unnamed senior Ra'am member, reported that Ra'am will support an Eisenkot government. A senior bloc figure told Ynet on Nov 8 that Liberman has no intention of backing a narrower emergency government without a majority. Eisenkot formally received the mandate on Nov 8 with 28 days to form a government, the Jerusalem Post reports. On Nov 8 Liberman posted that he would not help establish a government dependent on Arab parties, Ynet reports. A Ynet analysis on Nov 8, citing people close to Eisenkot, says he sees unity with Netanyahu as a last resort and may bring a minority government to a confidence vote without full coalition agreement. On Nov 8 Golan said that if Liberman wants a government that won't draft the Haredim he can form one with Netanyahu, while Liberman called Golan's criticism stupid and malicious, Ynet reports. Ynet reports that at their Nov 9 meeting Liberman asked Eisenkot to drop the idea of a minority government backed by Arab parties. On Nov 10 Ynet reported, citing unnamed sources, that Abbas has agreed in principle to Eisenkot's condition of recognizing Hamas as a terrorist organization, and Golan confirmed talks with Ra'am are underway. On Nov 17 Ra'am's Abbas warned that a minority government without the Haredi parties would be very dangerous and could not survive, the Times of Israel reports. On Nov 19 the Times of Israel, citing Hebrew media and Haaretz, reported Eisenkot plans a Knesset vote on a minority government with Ra'am voting in favor without a deal and the Joint List abstaining; no statement from Eisenkot accompanied the reports. Later on Nov 19 Channel 13 reported that Bennett told Eisenkot he would not back such a government at this stage, and the Times of Israel says Liberman would vote against it. On Nov 20 Yashar officials told the Jerusalem Post the party will put a minority government to a vote before Dec 6 if talks fail, with Ra'am and the Joint List offering outside support but no ministers. Later on Nov 20 Eisenkot himself said he would form an emergency government if a broad coalition can't be built, the Times of Israel reports. Netanyahu warned on Nov 20 that such a government relying on Arab-party votes could form as early as next week and called it inconceivable, Israel National News reports. Shas's newspaper Haderech called Eisenkot's minority-government plan dangerous on its Nov 21 front page, Ynet reports. On Nov 23 Kan reported, per the Times of Israel as relayed by ANI, that Eisenkot is weighing a surprise coalition announcement and a Knesset vote within a day or two to curb defections. On Nov 24 Ynet reported that Bennett wants more time and is expected to vote against a rushed minority government, deciding only near the end of the mandate. On Nov 25 Liberman told Kan he would allow a government backed by UTJ and possibly Ra'am, Ynet reports. On Nov 26 Walla reported, per the Jerusalem Post, that Eisenkot has resolved to swear in a government even if talks with Likud and the Haredi parties fail. On Nov 26 Abbas predicted a government of the change bloc, Ra'am and UTJ with Joint List outside support, the Times of Israel reports, and Walla reports Eisenkot wants such a government with outside Ra'am support as early as next Wednesday. On Nov 27 Channel 12 reported that Ra'am pledged to back an Eisenkot government's votes for its full term, including security decisions, and seeks cabinet posts for Abbas and Yoav Segalovitz, the Times of Israel reports. On Nov 28 Abbas told Channel 12 that he and Ra'am consider Hamas a terror organization and that the matter is settled, i24NEWS reports, though AFP describes him as stopping short of explicit recognition. On Nov 29 JFeed, citing unnamed sources, reported that if talks with Bennett or UTJ fail in time, Eisenkot would form a government relying on Ra'am and the Joint List plus whichever of the two has agreed. On Nov 29 senior political officials told Ynet that Eisenkot's allies aim to swear in a government on Monday, Dec 7. On Nov 30 Netanyahu called supporters to a Dec 1 rally outside the Knesset against an Eisenkot government backed by Arab parties, the Times of Israel reports; the Jerusalem Post lists Smotrich and Ben-Gvir among confirmed attendees. On Dec 1 Ynet reported Yashar! and Together had agreed the main outstanding issues overnight, with Bennett still awaiting the conscription framework before signing. On Dec 1 Eisenkot said all bloc parties had agreed coalition terms and that he would widen the government before or after its swearing-in, Reuters reports. On Dec 1 Kan reported, per ANI, that Abbas told the bloc Ra'am would back the government without a formal coalition agreement, and Channel 12 reported Eisenkot plans to tell Herzog on Dec 2 that he has formed a government.",
       "blockers": [
         {
           "party": "ל",
@@ -406,15 +406,15 @@
     },
     "ג": {
       "backs": "No recommendation",
-      "stance": "UTJ's Rabbis Lando and Hirsch were to be briefed on the draft framework on Dec 1 and decide whether to sign or seek changes; no decision has been reported, Ynet says.",
+      "stance": "UTJ officials urged Eisenkot to ask Herzog for a 14-day extension so the rabbis can approve a deal, with talks stuck on yeshiva exemptions and draft-dodger arrests, Channel 12 reports.",
       "red_lines": [
         "Draft exemptions for yeshiva students",
         "Haredi school funding not tied to core curriculum",
         "Religion-state status quo"
       ],
-      "date": "2026-12-01",
-      "url": "https://www.ynetnews.com/article/sjmjts2k7g",
-      "source": "Ynet News",
+      "date": "2026-12-02",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/",
+      "source": "Times of Israel (citing Channel 12)",
       "lines_url": "https://www.timesofisrael.com/liveblog_entry/utj-head-sets-price-of-support-draft-exemptions-school-funding-and-religion-state-status-quo/",
       "lines_source": "Red lines: Times of Israel (Nov 10)"
     },
@@ -462,6 +462,30 @@
     }
   },
   "timeline": [
+    {
+      "at": "2026-12-02T11:25:00Z",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Channel 12 reports Eisenkot aims to swear in his government before the mandate expires Sunday, even without a deal with UTJ.",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/",
+      "source": "Times of Israel (citing Channel 12)"
+    },
+    {
+      "at": "2026-12-02T11:25:00Z",
+      "who": "UTJ",
+      "party": "ג",
+      "text": "UTJ officials reportedly urged Eisenkot to seek a 14-day extension from Herzog, but he is said to be reluctant to give Netanyahu more time.",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/",
+      "source": "Times of Israel (citing Channel 12)"
+    },
+    {
+      "at": "2026-12-02T11:25:00Z",
+      "who": "Naftali Bennett",
+      "party": "רק",
+      "text": "An unnamed source tells Channel 12 that Bennett conditioned joining on a Haredi draft deal he can review and 55 Jewish-party MKs.",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/",
+      "source": "Times of Israel (citing Channel 12)"
+    },
     {
       "at": "2026-12-02",
       "who": "Gadi Eisenkot",
@@ -677,30 +701,6 @@
       "text": "Eisenkot's office said he spoke by phone with Trump about Iran, disarming Hamas and expanding the Abraham Accords, Reuters reports via Al-Monitor.",
       "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-speaks-trump-coalition-talks-gain-steam",
       "source": "Reuters (via Al-Monitor)"
-    },
-    {
-      "at": "2026-12-01",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "Eisenkot said the next government would honour Netanyahu's diplomatic agreements and pursue the war aims in Gaza, AFP reports.",
-      "url": "https://www.al-monitor.com/originals/2026/12/israels-netanyahu-calls-rally-unity-talks-break-down",
-      "source": "AFP (via Al-Monitor)"
-    },
-    {
-      "at": "2026-11-30T20:37:00Z",
-      "who": "Benjamin Netanyahu",
-      "party": "מחל",
-      "text": "Netanyahu called supporters to a mass rally outside the Knesset on Dec 1 at 7:30 pm against an Eisenkot coalition backed by Arab parties.",
-      "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-calls-on-supporters-to-protest-at-knesset-tomorrow-against-coalition-with-arab-parties/",
-      "source": "Times of Israel"
-    },
-    {
-      "at": "2026-11-30T20:31:00Z",
-      "who": "Bezalel Smotrich",
-      "party": "ט",
-      "text": "Smotrich and Ben-Gvir are among ministers confirmed for Netanyahu's Knesset rally, with Smotrich urging Jews to resist a government relying on 'enemies' votes.",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916663",
-      "source": "Jerusalem Post"
     }
   ]
 }
