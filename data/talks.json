@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02T09:23:11Z",
-  "summary": "Eisenkot, who holds President Herzog's mandate until Dec 6, has signed coalition terms with every party in his bloc, and Israeli media report he is expected to tell Herzog on Dec 2 that he has formed a government. His bloc's leaders agreed on Dec 1 to wait for UTJ's Rabbis Lando and Hirsch to rule on the draft framework, and no decision had been reported as of early Dec 2. Ra'am's Abbas told the bloc his party would back the government without a formal coalition deal, Kan reports. In a video to a Dec 1 Knesset rally, Netanyahu renewed his call for a unity government and said he was willing to give up the first rotation slot, ANI reports.",
+  "updated": "2026-12-02T12:18:38Z",
+  "summary": "Eisenkot, who holds President Herzog's mandate until Dec 6, has signed coalition terms with every party in his bloc, and Channel 12 now expects him to announce on Dec 2 or Dec 3 that he has formed a government, AFP reports. He is making a last-minute push to bring UTJ in, with military service for yeshiva students still the sticking point, and no ruling from UTJ's rabbis had been reported by midday Dec 2. Ra'am has said it will back the government without a formal deal, and AFP says Eisenkot appears ready to present even a minority government and broaden it later. Netanyahu again urged a unity government and warned against relying on Arab parties, while Eisenkot's Yashar condemned the Dec 1 right-wing rally near the Knesset.",
   "phase": {
     "now": "Eisenkot has the mandate (deadline Dec 6, 2026, extendable by up to 14 days)",
-    "next": "Channel 12 reports Eisenkot will tell Herzog on Dec 2 that he has formed the 38th government, but his bloc is first waiting for UTJ's rabbis to decide on the draft framework, Ynet reports. He then needs a Knesset confidence vote; if he fails, Herzog can task another MK for 28 days with no extension.",
-    "url": "https://www.ynetnews.com/article/sjmjts2k7g",
-    "source": "Ynet News"
+    "next": "Channel 12 expects Eisenkot to tell Herzog on Dec 2 or Dec 3 that he has formed the 38th government, AFP reports; a Knesset confidence vote must then follow within seven days. If he fails, Herzog can task another MK for 28 days with no extension.",
+    "url": "https://www.thestandard.com.hk/world/article/350256/Israels-Eisenkot-courts-ultra-Orthodox-parties-before-new-government-announcement",
+    "source": "The Standard (AFP)"
   },
   "scenarios": [
     {
@@ -346,16 +346,16 @@
     },
     "דרך": {
       "backs": "Recommended Eisenkot; holds the mandate",
-      "stance": "On Dec 1 Eisenkot and his bloc's leaders met in Herzliya to prepare a swearing-in and chose to await UTJ's rabbis' ruling first, Ynet reports.",
+      "stance": "AFP reports Eisenkot is pressing a last-minute bid to bring in UTJ and is ready to keep talking after the government forms to widen its support.",
       "red_lines": [
         "National service for all",
         "Netanyahu out",
         "No rotation with Netanyahu",
         "Partners must accept his four principles"
       ],
-      "date": "2026-12-01",
-      "url": "https://www.ynetnews.com/article/sjmjts2k7g",
-      "source": "Ynet News"
+      "date": "2026-12-02",
+      "url": "https://www.thestandard.com.hk/world/article/350256/Israels-Eisenkot-courts-ultra-Orthodox-parties-before-new-government-announcement",
+      "source": "The Standard (AFP)"
     },
     "רק": {
       "backs": "Recommended Eisenkot",
@@ -462,6 +462,30 @@
     }
   },
   "timeline": [
+    {
+      "at": "2026-12-02",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "AFP reports Eisenkot is making a last-minute attempt to bring UTJ into his coalition, with yeshiva students' military service the dividing issue.",
+      "url": "https://www.thestandard.com.hk/world/article/350256/Israels-Eisenkot-courts-ultra-Orthodox-parties-before-new-government-announcement",
+      "source": "The Standard (AFP)"
+    },
+    {
+      "at": "2026-12-02",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Channel 12 expects Eisenkot to announce on Wednesday or Thursday that he has formed a government, AFP reports.",
+      "url": "https://www.thestandard.com.hk/world/article/350256/Israels-Eisenkot-courts-ultra-Orthodox-parties-before-new-government-announcement",
+      "source": "The Standard (AFP)"
+    },
+    {
+      "at": "2026-12-02",
+      "who": "Yashar!",
+      "party": "דרך",
+      "text": "Yashar condemned the right-wing rally near the Knesset and blamed Netanyahu and Ben-Gvir for stoking it.",
+      "url": "https://www.timesofisrael.com/liveblog-december-02-2026/",
+      "source": "Times of Israel"
+    },
     {
       "at": "2026-12-01T20:37:00Z",
       "who": "Mansour Abbas",
@@ -677,30 +701,6 @@
       "text": "Smotrich and Ben-Gvir are among ministers confirmed for Netanyahu's Knesset rally, with Smotrich urging Jews to resist a government relying on 'enemies' votes.",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916663",
       "source": "Jerusalem Post"
-    },
-    {
-      "at": "2026-11-30T18:48:00Z",
-      "who": "Naftali Bennett",
-      "party": "רק",
-      "text": "Bennett said Together agrees with Yashar! on 90% of issues but is waiting for an agreed conscription plan before signing.",
-      "url": "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
-      "source": "Times of Israel"
-    },
-    {
-      "at": "2026-11-30T18:48:00Z",
-      "who": "Yaakov Asher",
-      "party": "ג",
-      "text": "UTJ chair Asher said the party is waiting for Yashar!'s draft law or principles document.",
-      "url": "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
-      "source": "Times of Israel"
-    },
-    {
-      "at": "2026-11-30T14:23:00Z",
-      "who": "Gadi Eisenkot",
-      "party": "דרך",
-      "text": "Eisenkot told his faction that unity talks with Likud were at an impasse, saying Likud's offer meant keeping Ben-Gvir and dropping a state inquiry: \"That is not unity.\"",
-      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-talks-with-likud-at-an-impasse-calls-on-bennett-to-rise-to-the-occasion/",
-      "source": "Times of Israel"
     }
   ]
 }
