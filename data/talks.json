@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:23:47Z",
+  "updated": "2026-12-02T06:24:55Z",
   "summary": "Eisenkot, who holds President Herzog's mandate until Dec 6, has signed coalition terms with every party in his bloc, and Israeli media report he is expected to tell Herzog on Dec 2 that he has formed a government. His bloc's leaders agreed on Dec 1 to wait for UTJ's Rabbis Lando and Hirsch to rule on the draft framework, and no decision had been reported as of early Dec 2. Ra'am's Abbas told the bloc his party would back the government without a formal coalition deal, Kan reports. In a video to a Dec 1 Knesset rally, Netanyahu renewed his call for a unity government and said he was willing to give up the first rotation slot, ANI reports.",
   "phase": {
     "now": "Eisenkot has the mandate (deadline Dec 6, 2026, extendable by up to 14 days)",
@@ -496,6 +496,14 @@
     },
     {
       "at": "2026-12-01",
+      "who": "Amir Ohana",
+      "party": "מחל",
+      "text": "Likud's outgoing speaker Ohana told 103FM that in almost every scenario Eisenkot is Israel's next prime minister.",
+      "url": "https://www.timesofisrael.com/eisenkot-says-closer-than-ever-to-ousting-netanyahu-after-inking-byachad-deal/",
+      "source": "Times of Israel"
+    },
+    {
+      "at": "2026-12-01",
       "who": "Gadi Eisenkot",
       "party": "דרך",
       "text": "Channel 12 reports Eisenkot will inform Herzog on Wednesday that he has formed the 38th government.",
@@ -692,14 +700,6 @@
       "party": "דרך",
       "text": "Eisenkot told his faction that unity talks with Likud were at an impasse, saying Likud's offer meant keeping Ben-Gvir and dropping a state inquiry: \"That is not unity.\"",
       "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-talks-with-likud-at-an-impasse-calls-on-bennett-to-rise-to-the-occasion/",
-      "source": "Times of Israel"
-    },
-    {
-      "at": "2026-11-30T14:02:00Z",
-      "who": "Bezalel Smotrich",
-      "party": "ט",
-      "text": "Smotrich urged named Eisenkot-bloc MKs to vote against a minority government and attacked Eisenkot, Bennett and Liberman for silence on the AG's E1 intervention.",
-      "url": "https://www.timesofisrael.com/liveblog_entry/smotrich-blasts-ag-over-e1-intervention-urges-eisenkot-bloc-mks-to-block-minority-government/",
       "source": "Times of Israel"
     }
   ]
