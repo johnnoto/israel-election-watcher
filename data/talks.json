@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T06:23:15Z",
-  "summary": "Eisenkot, who holds President Herzog's mandate until Sunday, Dec 6, has signed coalition deals with Yisrael Beiteinu, the Democrats and Together, but Bennett has refused to back a minority government relying on the Joint List, while the six other MKs in his faction broke away and are reported to back any Eisenkot-led government. On Thursday night Eisenkot met Liberman, Lapid, Golan and the Together rebels without Bennett, and they said they had agreed on next steps to form a government as soon as possible, the Times of Israel reports. Israel National News reports Eisenkot will wait for Degel HaTorah's rabbis to rule on the Haredi draft framework before announcing a government, and Channel 12 says a UTJ deal is not expected before Saturday night. Likud says it stands behind Netanyahu, and Shas has opposed UTJ's talks with Yashar!.",
+  "updated": "2026-12-04T09:24:07Z",
+  "summary": "Eisenkot, who holds President Herzog's mandate until Sunday, Dec 6, has signed coalition deals with Yisrael Beiteinu, the Democrats and Together, while Bennett refuses to back a minority government relying on the Joint List and the six other MKs in his faction are negotiating with Yashar! on their own. After a Thursday-night meeting without Bennett, the bloc's leaders said they had agreed on next steps, and Ynet reports they aim to swear in a government early next week. A UTJ source told the Jerusalem Post a draft framework with Yashar! has been agreed pending the rabbis' approval, expected after Saturday night, and Degel HaTorah is reportedly seeking Shas's spiritual leader's backing. Likud says it stands behind Netanyahu, and Shas has so far said it will stay in the right-wing bloc.",
   "phase": {
     "now": "Eisenkot has the mandate (deadline Dec 6, 2026, extendable by up to 14 days)",
     "next": "Eisenkot must tell Herzog by Sunday, Dec 6 that he has formed a government or ask for up to 14 more days; UTJ lawmakers are due to put the draft framework to their rabbis on Saturday night. If he fails, Herzog can task another MK for 28 days with no extension.",
@@ -418,15 +418,15 @@
     },
     "ג": {
       "backs": "No recommendation",
-      "stance": "Channel 12 reports a UTJ–Yashar! deal is not expected to be finalized before Saturday night, when UTJ lawmakers meet their rabbis, after Ynet reported Yashar! offered UTJ the Finance and House committee chairs.",
+      "stance": "A UTJ source told the Jerusalem Post the party has agreed a draft framework with Yashar! pending its rabbis' approval, while Asher said, per Ynet, no deal would come before Saturday night.",
       "red_lines": [
         "Draft exemptions for yeshiva students",
         "Haredi school funding not tied to core curriculum",
         "Religion-state status quo"
       ],
-      "date": "2026-12-03",
-      "url": "https://www.timesofisrael.com/eisenkots-bloc-meets-sans-bennett-agrees-on-next-steps-to-form-new-govt-asap/",
-      "source": "Times of Israel (citing Channel 12, Ynet)",
+      "date": "2026-12-04",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917030",
+      "source": "Jerusalem Post; Israel.com (citing Ynet)",
       "lines_url": "https://www.timesofisrael.com/liveblog_entry/utj-head-sets-price-of-support-draft-exemptions-school-funding-and-religion-state-status-quo/",
       "lines_source": "Red lines: Times of Israel (Nov 10)"
     },
@@ -474,6 +474,38 @@
     }
   },
   "timeline": [
+    {
+      "at": "2026-12-04",
+      "who": "United Torah Judaism",
+      "party": "ג",
+      "text": "A UTJ source told the Jerusalem Post the party has agreed a draft framework with Yashar!, pending its rabbis' approval.",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917030",
+      "source": "Jerusalem Post"
+    },
+    {
+      "at": "2026-12-04",
+      "who": "Yashar!",
+      "party": "דרך",
+      "text": "Maariv reports, per the Jerusalem Post, that Yashar! is internally divided over pursuing a unity or a minority government.",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917079",
+      "source": "Jerusalem Post (citing Maariv)"
+    },
+    {
+      "at": "2026-12-03",
+      "who": "Gadi Eisenkot",
+      "party": "דרך",
+      "text": "Ynet reports the bloc aims to have a government sworn in early next week, while Kan says Yashar! planned to announce next steps after its Friday faction meeting.",
+      "url": "https://www.israel.com/news/eisenkot-holds-off-on-declaring-a-government-awaits-rabbis-answer",
+      "source": "Israel.com (citing Ynet, Kan)"
+    },
+    {
+      "at": "2026-12-03",
+      "who": "Yaakov Asher",
+      "party": "ג",
+      "text": "UTJ's Asher said, as quoted by Ynet, that an agreement would not come before Saturday night.",
+      "url": "https://www.israel.com/news/eisenkot-holds-off-on-declaring-a-government-awaits-rabbis-answer",
+      "source": "Israel.com (citing Ynet)"
+    },
     {
       "at": "2026-12-03T21:57:00Z",
       "who": "Gadi Eisenkot",
@@ -681,38 +713,6 @@
       "text": "Bennett said at the Knesset that Together will not support a minority government relying on the Joint List, while giving Eisenkot unconditional backing for prime minister.",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913",
       "source": "Jerusalem Post"
-    },
-    {
-      "at": "2026-12-02T19:35:00Z",
-      "who": "Ahmad Tibi",
-      "party": "ודם",
-      "text": "Tibi responded on X that Bennett is against Eisenkot, the Jerusalem Post reports.",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913",
-      "source": "Jerusalem Post"
-    },
-    {
-      "at": "2026-12-02T19:35:00Z",
-      "who": "Yair Golan",
-      "party": "אמת",
-      "text": "Golan responded on X by urging Together's MKs to join him, the Jerusalem Post reports.",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913",
-      "source": "Jerusalem Post"
-    },
-    {
-      "at": "2026-12-02T19:35:00Z",
-      "who": "Naftali Bennett",
-      "party": "רק",
-      "text": "N12 reports senior sources in Eisenkot's bloc accuse Bennett of trying to stop the government, and Walla reports some Together MKs are wavering.",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913",
-      "source": "Jerusalem Post (citing N12, Walla)"
-    },
-    {
-      "at": "2026-12-02T16:46:00Z",
-      "who": "Naftali Bennett",
-      "party": "רק",
-      "text": "Haaretz reported Bennett privately urged bloc MKs to oppose a minority government without UTJ; Together called the report a lie.",
-      "url": "https://www.timesofisrael.com/yashar-said-to-tell-party-mks-to-either-support-arab-backed-government-or-resign",
-      "source": "Times of Israel (citing Haaretz)"
     }
   ]
 }
